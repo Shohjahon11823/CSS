@@ -1,0 +1,27 @@
+h2{
+    text-align: center;
+    background-color: aqua;
+}
+strong{
+    color: yellow;
+    background-color: black;
+    border: 3px solid red;
+    border-radius: 8px;
+}
+div{
+    width: 1450px;
+    height: 677px;
+    background-color: black;
+    border-bottom-left-radius: 40px;
+    border-top-right-radius: 40px;
+}
+img{
+ width: 340px;
+}
+p{
+    background-color: aliceblue;
+    font-size: 30px;
+    width: 1450px;
+    height: 225px;
+    border-radius: 15px;
+}
